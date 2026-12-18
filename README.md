@@ -13,3 +13,6 @@ Please contact me via DM on Discord or Twitter to ask for the password.
 - Twitter : @hinatyu ( https://x.com/hinatyu )
 - Discord : hinatapoko ( https://discordapp.com/users/239453096026046464 )
 
+-----
+
+[![Downloads](https://img.shields.io/github/downloads/ProjectHiNAtyu/IW8Plus_PHAC_RTM_Tool_Release/total?logo=github&label=downloads)](https://github.com/ProjectHiNAtyu/IW8Plus_PHAC_RTM_Tool_Release/releases)
