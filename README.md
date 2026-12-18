@@ -1,2 +1,15 @@
-# IW8Plus_PHAC_RTM_Tool_Release
-(For academic research and educational purposes only. Files that can be used directly are not available to the public.) A personal client for experimenting, developing, and researching Call of Duty.
+# This repository was created for academic research and educational purposes.
+# I do not distribute any software such as Injector that can be used directly in the game.
+# If you wish to use these works, you must create your own software and use it at your own risk.
+
+Please contact me via DM on Discord or Twitter to ask for the password.
+
+-----
+
+[ Contact ]
+ 
+- HiNAtyu
+- YouTube : https://www.youtube.com/@HiNAtyuRoom
+- Twitter : @hinatyu ( https://x.com/hinatyu )
+- Discord : hinatapoko ( https://discordapp.com/users/239453096026046464 )
+
